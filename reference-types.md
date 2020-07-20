@@ -12,11 +12,9 @@ func main() {
 }
 ```
 
-The root of the confusion comes from C++:
+The root of the confusion comes from C++: "A reference is a type of C++ variable that acts as an alias to another object or value."
 
-reference type: a variable contains a reference to another value.
-In contrasts, in c++ a reference is: "A reference is a type of C++ variable that acts as an alias to another object or value."
-
+```c++
 #include <stdio.h>
 
 int main() {
@@ -27,6 +25,7 @@ int main() {
         printf("%p %p %p\n", &a, &b, &c); // 0x7ffe114f0b14 0x7ffe114f0b14 0x7ffe114f0b14
         return 0;
 }
+```
 
 It is not possible to create a Go program where two variables share the same storage location in memory.
 It is possible to create two variables whose contents point to the same storage location,
